@@ -16,7 +16,17 @@ summary: xxxxx
 
 {% import 'macros.html' as m %}
 
-Buy poles
-good price no? Sure they are hiking poles
-Great spot for skiing
-Mountain bikes everywhere
+Paddleboats
+Lake with mountains in background
+Hotel bikes
+Coffee Mame?
+Picnic - store with self checkout don't know how to use
+Old town by river
+High point fortress sitting on ledge
+Church with the unimpressive stained glass windows
+Aperol spritz by the water
+Midwestern woman arguing with her husband about how late he was at the casino
+"Au contraire mon frere"
+
+
+Michelin star restaurant

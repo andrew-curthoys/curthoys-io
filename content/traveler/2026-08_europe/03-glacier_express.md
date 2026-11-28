@@ -30,6 +30,7 @@ Waiters kept saying they couldn't help us because of Excellence Class
 Food was amazing
 
 
+Canadian woman got the cow bell to mess with her friends
 
 Arch bridge in the bar
 Talking to fellas
