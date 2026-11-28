@@ -16,6 +16,59 @@ summary: xxxxx
 
 {% import 'macros.html' as m %}
 
+<h4 class="article-subheader">I Got A Cowbell</h4>
+cowbell story? Canadian tourists this woman got a cowbell then wore it around to
+mess with her friends?
+
+
+
+
+
+<h4 class="article-subheader">And Then You Are Upstairs</h4>
+With an hour or two left in the journey we decide to stretch our legs and head
+back to the bar car. 
+
+We order a Matterhorn Pilsner and a MonteRosa Lager both from Zermatt Matterhorn
+Brauerei, and look for an empty spot on the rail against the window.
+
+"Oh here, let me move, you stand here," a Swiss gentleman insists when he
+notices our real estate scanning.
+
+"Oh no that's ok we're fine"
+
+"No no, here stand here, you must you must! The bridge is coming up, this is the
+best spot to see it!"
+
+"Well I *do* love bridges"
+
+"I take this train every week, I've seen the bridge a hundred times, please,
+enjoy."
+
+"Thank you!"
+
+
+
+"Do you have any recommendations while we're in St. Moritz?"
+
+"Oh yes you must go to mouguououuuzts moooureaiiiah"
+
+*blank stare*
+
+"How do you pronounce that?"
+
+"mougououuououuuouuousstts mouuuureewaiaiiia"
+
+"Can you show me on the phone"
+
+He takes my phone and inputs "Muottas Muragl" into the google machine.
+
+
+
+
+
+
+"Ok so we are about to go through a tunnel, when we go into the tunnel we go
+around and around and when we come out we will be upstairs!"
 
 The lynchpin for the entire trip
 Shannon could convince me to go hiking if there was a train journey
