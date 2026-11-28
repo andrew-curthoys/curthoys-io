@@ -21,6 +21,13 @@ cowbell story? Canadian tourists this woman got a cowbell then wore it around to
 mess with her friends?
 
 
+<h4 class="article-subheader">Excellence Class</h4>
+The entirety of the Switzerland leg of this trip centers on the Glacier Express
+train. Earlier this year our friends Alex & Kunal traveled to Switzerland for a
+winter vacation. A peculiar choice for two non-skiers in my opinion, but my
+travel calendar is centered around the possibility of slidable precipitation on
+inclined planes.
+
 
 
 
@@ -58,10 +65,33 @@ enjoy."
 
 "mougououuououuuouuousstts mouuuureewaiaiiia"
 
-"Can you show me on the phone"
+"Uhhh Can you show me on the phone?"
 
 He takes my phone and inputs "Muottas Muragl" into the google machine.
 
+"Oh wow, I would have never gotten there. I don't think we have many G's cozied
+up to L's in English. Ok now that I see how it's spelled, how do you
+pronounce that?"
+
+"*Moo-tas Moo-raiyl*"
+
+"Ah, ok I see it now. *Moo-raiyl*. So what is *Moo-tas Moo-raiyl*?"
+
+"There is this train you take, it takes you upstairs and you are upstairs anc
+can see the whole St. Moritz. Up on the mountaintop. There is a very nice
+restaurant and you can do some hiking. Do you like hiking?"
+
+"We've been hiking every day of this trip!"
+
+"Oh well then you MUST go!"
+
+"Perfect, *Moo-goo Moo-rigel* it is"
+
+"*Moo-tas Mooo-raiyl*"
+
+"I'll just put it into Google Maps, I don't think anyone will understand me"
+
+"That's probably a good idea."
 
 
 
